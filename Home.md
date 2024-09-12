@@ -1,1 +1,1 @@
-Welcome to the Global-Minor wiki!
+# About me
