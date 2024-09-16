@@ -1,5 +1,7 @@
 # About me
-![Profilepicture](https://github.com/user-attachments/assets/67cc5a8b-fa83-408d-989f-4de7d13908cb)
+
+![Profilepicture_50](https://github.com/user-attachments/assets/cd2db708-e680-4110-818a-b1455510ddbc)
+
 Enthusiastic about IT and artificial intelligence, I am ready to participate in the Global Minor curriculum at Belgium IT Varsity. Having experience working with young, varied teams and coaching provincial cricket, I have developed my leadership and communication abilities. Having seen much of Australia, Thailand, and Mauritius, my drive to learn from many cultures matches my passion in technology.
 
 Curiosity drives me, hence I get ideas from the multidisciplinary approach of people like Steve Jobs. I enjoy working with others, and via global IT projects, I have come to see the need of several points of view in the solution of problems. Immersion in Europe's rich culture excites me as well as helping projects with my special combination of knowledge and expertise.
