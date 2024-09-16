@@ -1,6 +1,7 @@
 # About me
 
-![Profilepicture_50](https://github.com/user-attachments/assets/cd2db708-e680-4110-818a-b1455510ddbc)
+
+![Profilepicture_50](https://github.com/user-attachments/assets/3078c773-cd5e-4976-a62c-8180ebb664f8)
 
 Enthusiastic about IT and artificial intelligence, I am ready to participate in the Global Minor curriculum at Belgium IT Varsity. Having experience working with young, varied teams and coaching provincial cricket, I have developed my leadership and communication abilities. Having seen much of Australia, Thailand, and Mauritius, my drive to learn from many cultures matches my passion in technology.
 
