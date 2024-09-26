@@ -9,5 +9,6 @@ Curiosity drives me, hence I get ideas from the multidisciplinary approach of pe
 
 Winston Churchill's remarks, "Success is not final, failure is not fatal: It is the courage to continue that counts," capture the essence of persistence—that which drives success.
 
-[CV - Carli.pdf](https://github.com/user-attachments/files/17009604/CV.-.Carli.pdf)
+
+[Tech Manifesto.pdf](https://github.com/user-attachments/files/17144812/Tech.Manifesto.pdf)
 
