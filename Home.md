@@ -5,7 +5,7 @@
 
 # Personal goals
 ## Communication:
-* Aim: Get good in cross-cultural communication so that, when dealing with several groups across nations, you guarantee empathy and clarity.
+* Aim: Get good in cross-cultural communication so that, when dealing with several groups across nations, I guarantee empathy and clarity.
 * Actions: Learn active listening and modify my approach of speaking to match different cultural standards. When at all feasible, speak in local languages to establish rapport.
 ## Collaboration:
 *  Aim: Share knowledge and be receptive to learning from others to promote great cooperation among colleagues from many areas.
